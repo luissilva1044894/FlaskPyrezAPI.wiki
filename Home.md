@@ -1,6 +1,6 @@
 # Welcome to the FlaskPyrezAPI wiki!
 
-![Paladins](https://static-cdn.jtvnw.net/ttv-boxart/Paladins-285x380.jpg)
+![Paladins](http://cds.q6u4m8x5.hwcdn.net/Launcher/Paladins/live/images/Launcher-Large-Lore-713x326.jpg)
 
 FlaskPyrezAPI is a Paladins API endpoint for Twitch commands that provides datas about players, matches and others stats of the game [Paladins](https://paladins.com).
 
